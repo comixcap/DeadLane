@@ -94,3 +94,9 @@ open DeadLane.xcodeproj
 ```
 
 Xcode 15+, iOS 16.0+. Clone and run — there is nothing to configure.
+
+---
+
+## How this was built
+
+Built with Claude, Anthropic's AI assistant, as a coding partner. I wrote the specification and the architecture constraints, ran the review cycle and tested on device sizes from iPhone SE to iPad; the assistant wrote code against that spec. More on how I work: [github.com/comixcap](https://github.com/comixcap)
