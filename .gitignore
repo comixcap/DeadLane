@@ -1,0 +1,54 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+
+# Xcode — пользовательские настройки и состояние
+xcuserdata/
+*.xcuserstate
+*.xcuserdatad/
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Сборка
+build/
+DerivedData/
+*.o
+*.LinkFileList
+*.swiftmodule
+
+# Подписи и сертификаты — НИКОГДА не коммитить
+*.mobileprovision
+*.p12
+*.pem
+*.cer
+*.certSigningRequest
+
+# Секреты
+.env
+.env.*
+secrets.plist
+GoogleService-Info.plist
+
+# Зависимости
+Pods/
+Carthage/Build/
+.swiftpm/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcworkspace/xcuserdata/
+
+# Инструменты
+.claude/settings.local.json
+*.log
+PROMPT_TEMPLATE.md
+
+# Внутренние документы (не для публикации)
+REQUIREMENTS.md
+APPLE_REVIEW_RESPONSE.txt
+PROMPT_TEMPLATE.md
