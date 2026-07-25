@@ -8,6 +8,24 @@ Everything on screen is drawn with `Canvas` and `Path`. Everything you hear is s
 
 ---
 
+## Screenshots
+
+| Menu | Choose a gate | Multiplier gates |
+|---|---|---|
+| ![Menu](docs/screenshots/01-menu.jpg) | ![Gates](docs/screenshots/02-gates.jpg) | ![Multipliers](docs/screenshots/03-multipliers.jpg) |
+
+| Boss | Squad | Mission clear |
+|---|---|---|
+| ![Boss](docs/screenshots/04-boss.jpg) | ![Squad](docs/screenshots/05-squad.jpg) | ![Clear](docs/screenshots/06-mission-clear.jpg) |
+
+Every pixel above is `Canvas` output — the bridge, the squad, the horde, the gates and the tracers are all drawn at runtime. There are no sprites in this repository.
+
+**iPad** — the board scales proportionally from iPhone SE upward:
+
+![iPad](docs/screenshots/ipad-gameplay.jpg)
+
+---
+
 ## The interesting parts
 
 **Procedural audio — [`Shared/SoundManager.swift`](DeadLane/Shared/SoundManager.swift), 270 lines.**
