@@ -87,6 +87,12 @@ DeadLane/
 
 20 Swift files · ~3,500 lines · 119 Canvas art blocks · 0 asset files
 
+## Known trade-offs
+
+- **No unit tests yet.** Verification is currently by running the app — across device sizes, and over existing saved data rather than only a clean install. The pure functions are the obvious first targets.
+
+- `GameEngine.swift` owns the whole simulation and would benefit from splitting out the boss behaviours.
+
 ## Build
 
 ```bash
